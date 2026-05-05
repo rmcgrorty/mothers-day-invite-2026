@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>For Mom — A Mother's Day Day-Trip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500;1,9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --cream: #f1e9db;
+    --cream-2: #ebe1cf;
+    --paper: #f7f0e1;
+    --ink: #1f1a14;
+    --ink-soft: #4a4036;
+    --ink-mute: #7a6e5e;
+    --rose: oklch(0.62 0.10 25);
+    --sage: oklch(0.55 0.06 145);
+    --rule: rgba(31,26,20,0.18);
+    --rule-soft: rgba(31,26,20,0.10);
+  }
+  *{ box-sizing: border-box; -webkit-text-size-adjust: 100%; }
+  html, body{ margin:0; padding:0; }
+  body{
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Newsreader", Georgia, serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0.005em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    background-image:
+      radial-gradient(rgba(31,26,20,0.045) 1px, transparent 1px),
+      radial-gradient(rgba(31,26,20,0.025) 1px, transparent 1px);
+    background-size: 3px 3px, 7px 7px;
+    background-position: 0 0, 1px 2px;
+  }
+
+  .page{
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 0 22px 96px;
+    position: relative;
+  }
+
+  /* ——— Envelope hero ——— */
+  .hero{
+    padding: 56px 0 28px;
+    text-align: center;
+    position: relative;
+  }
+  .hero::before{
+    content:"";
+    position: absolute; left:50%; top: 24px;
+    transform: translateX(-50%);
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--rose);
+  }
+  .eyebrow{
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 0 0 26px;
+  }
+  .hero h1{
+    font-family: "Fraunces", serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: clamp(46px, 14vw, 60px);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin: 0;
+    color: var(--ink);
+  }
+  .hero h1 .amp{
+    display: block;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--rose);
+    margin: 6px 0;
+    font-size: 0.78em;
+  }
+  .hero h1 .day{
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    font-size: 0.78em;
+  }
+  .hero .for{
+    display: inline-block;
+    margin-top: 22px;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 18px;
+    color: var(--ink-soft);
+  }
+  .hero .for em{
+    font-style: italic;
+    color: var(--rose);
+    font-weight: 400;
+  }
+
+  .stamp{
+    position: absolute;
+    top: 28px; right: 14px;
+    width: 64px; height: 76px;
+    border: 1px dashed var(--rule);
+    padding: 6px;
+    transform: rotate(4deg);
+    display: grid;
+    place-items: center;
+  }
+  .stamp .inner{
+    width: 100%; height: 100%;
+    border: 1px solid var(--rule);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 8px;
+    letter-spacing: 0.1em;
+    color: var(--ink-mute);
+    line-height: 1.4;
+    padding: 4px;
+    background:
+      repeating-linear-gradient(45deg, transparent 0 4px, rgba(31,26,20,0.04) 4px 5px);
+  }
+  .stamp .inner b{
+    display:block;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--rose);
+    letter-spacing: 0;
+    margin-bottom: 2px;
+  }
+
+  /* ——— Letter intro ——— */
+  .letter{
+    padding: 18px 4px 28px;
+    text-align: center;
+  }
+  .letter p{
+    margin: 0 auto;
+    max-width: 36ch;
+    color: var(--ink-soft);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .letter .sig{
+    display: block;
+    margin-top: 18px;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--ink);
+  }
+
+  /* ——— Section divider ——— */
+  .ornament{
+    display: flex; align-items: center; gap: 12px;
+    margin: 28px 0;
+    color: var(--ink-mute);
+  }
+  .ornament .line{ flex:1; height:1px; background: var(--rule); }
+  .ornament .dot{
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--rose);
+  }
+  .ornament .dia{
+    width: 7px; height: 7px;
+    background: var(--ink-soft);
+    transform: rotate(45deg);
+  }
+
+  /* ——— Choose your adventure ——— */
+  .choose{
+    text-align: center;
+    margin: 8px 0 18px;
+  }
+  .choose .label{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 14px;
+  }
+  .choose h2{
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 18px;
+    color: var(--ink);
+  }
+  .toggle{
+    display: inline-flex;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 4px;
+    gap: 4px;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset, 0 1px 2px rgba(31,26,20,0.04);
+  }
+  .toggle button{
+    border: 0;
+    background: transparent;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-family: "Fraunces", serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+  .toggle button .compass{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    display: block;
+    color: var(--ink-mute);
+    margin-bottom: 1px;
+  }
+  .toggle button[aria-selected="true"]{
+    background: var(--ink);
+    color: var(--cream);
+  }
+  .toggle button[aria-selected="true"] .compass{ color: rgba(255,255,255,0.55); }
+
+  /* ——— Option card ——— */
+  .option{
+    display: none;
+  }
+  .option.active{ display: block; }
+
+  .opt-head{
+    text-align: center;
+    margin: 28px 0 8px;
+  }
+  .opt-head .badge{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 14px;
+  }
+  .opt-head .badge .pip{
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--rose);
+  }
+  .opt-head h3{
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 38px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin: 0;
+    color: var(--ink);
+  }
+  .opt-head .theme{
+    margin-top: 14px;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--ink-soft);
+    max-width: 32ch;
+    margin-left: auto; margin-right: auto;
+    line-height: 1.5;
+  }
+  .opt-head .meta{
+    margin-top: 16px;
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    color: var(--ink-mute);
+    text-transform: uppercase;
+  }
+  .opt-head .meta .sep{ color: var(--rule); }
+
+  /* timeline */
+  .timeline{
+    margin: 36px 0 0;
+    position: relative;
+  }
+  .stop{
+    position: relative;
+    padding: 0 0 30px 28px;
+    border-left: 1px solid var(--rule);
+    margin-left: 8px;
+  }
+  .stop:last-of-type{ border-left-color: transparent; padding-bottom: 0; }
+  .stop::before{
+    content:"";
+    position: absolute;
+    left: -5px; top: 6px;
+    width: 9px; height: 9px;
+    background: var(--cream);
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+  }
+  .stop.accent::before{
+    background: var(--rose);
+    border-color: var(--rose);
+  }
+  .stop .time{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 6px;
+  }
+  .stop h4{
+    font-family: "Fraunces", serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  .stop h4 em{
+    font-style: italic;
+    font-weight: 300;
+  }
+  .stop .where{
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 15px;
+    color: var(--rose);
+    margin-bottom: 10px;
+  }
+  .stop p{
+    margin: 0 0 10px;
+    color: var(--ink-soft);
+    font-size: 15.5px;
+    line-height: 1.55;
+  }
+  .stop .facts{
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+    display: grid;
+    gap: 6px;
+    border-top: 1px dashed var(--rule-soft);
+    padding-top: 12px;
+  }
+  .stop .facts li{
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+  .stop .facts li b{
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 500;
+    font-size: 9.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    padding-top: 3px;
+  }
+
+  .picks{
+    margin-top: 14px;
+    display: grid;
+    gap: 10px;
+  }
+  .pick{
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 12px 14px;
+    background: var(--paper);
+  }
+  .pick .pick-eye{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 6px;
+  }
+  .pick h5{
+    margin: 0 0 4px;
+    font-family: "Fraunces", serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: var(--ink);
+  }
+  .pick h5 em{ font-style: italic; font-weight: 300; }
+  .pick .sub{
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+  .pick p{
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  .pick .stats{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--rule-soft);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .pick .stats span b{ color: var(--ink); font-weight: 500; }
+
+  /* menu */
+  .menu{
+    margin-top: 6px;
+  }
+  .menu .menu-eye{
+    text-align: center;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 6px;
+  }
+  .menu h4.menu-title{
+    text-align: center;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 26px;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  .menu .menu-sub{
+    text-align: center;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--ink-mute);
+    margin-bottom: 18px;
+  }
+  .menu-group{
+    margin-top: 18px;
+  }
+  .menu-group .grp-label{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .menu-group .grp-label::after{
+    content:"";
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+  .menu-list{
+    list-style: none; padding: 0; margin: 0;
+    display: grid;
+    gap: 0;
+  }
+  .menu-list li{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    column-gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--rule-soft);
+  }
+  .menu-list li:last-child{ border-bottom: 0; }
+  .menu-list li .name{
+    font-family: "Fraunces", serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+  .menu-list li .name em{ font-style: italic; font-weight: 300; }
+  .menu-list li .addr{
+    display: block;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-mute);
+    margin-top: 2px;
+    line-height: 1.3;
+  }
+  .menu-list li a.map{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border: 1px solid var(--rule);
+    padding: 6px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+  }
+  .menu-list li a.map:hover{
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--ink);
+  }
+
+  /* drive home / closing */
+  .drive{
+    margin-top: 32px;
+    text-align: center;
+    padding: 22px 18px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: var(--paper);
+  }
+  .drive .eye{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+  .drive p{
+    margin: 0;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 22px;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .drive p em{ color: var(--rose); }
+
+  /* RSVP */
+  .rsvp{
+    margin-top: 56px;
+    text-align: center;
+  }
+  .rsvp .eye{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.36em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 12px;
+  }
+  .rsvp h3{
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 1.1;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+  .rsvp p{
+    margin: 0 auto 22px;
+    max-width: 30ch;
+    color: var(--ink-soft);
+    font-size: 15.5px;
+  }
+  .rsvp .seal{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 92px; height: 92px;
+    border-radius: 50%;
+    border: 1px solid var(--rose);
+    color: var(--rose);
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    text-align: center;
+    transform: rotate(-6deg);
+    position: relative;
+  }
+  .seal::before{
+    content:"";
+    position: absolute; inset: 4px;
+    border-radius: 50%;
+    border: 1px dashed rgba(180,90,90,0.4);
+  }
+  .seal b{
+    display: block;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 2px;
+    letter-spacing: 0.02em;
+  }
+
+  .footer{
+    margin-top: 40px;
+    text-align: center;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .footer .heart{ color: var(--rose); }
+
+  /* Smooth fade between options */
+  .option.active{
+    animation: fade 0.3s ease both;
+  }
+  @keyframes fade{
+    from{ opacity: 0; transform: translateY(4px); }
+    to{ opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 360px){
+    .hero h1{ font-size: 44px; }
+    .opt-head h3{ font-size: 32px; }
+    .stop .facts li{ grid-template-columns: 80px 1fr; }
+  }
+</style>
+</head>
+<body>
+  <main class="page" data-screen-label="01 Invitation">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="stamp" aria-hidden="true">
+        <div class="inner">
+          <span><b>♥</b>SAT<br/>MAY 09<br/>2026</span>
+        </div>
+      </div>
+      <p class="eyebrow">An Invitation · 2026</p>
+      <h1>
+        Happy
+        <span class="amp">Mother's</span>
+        <span class="day">Day</span>
+      </h1>
+      <span class="for">— for the loveliest <em>Mom</em></span>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter">
+      <div class="ornament" aria-hidden="true">
+        <span class="line"></span>
+        <span class="dot"></span>
+        <span class="dia"></span>
+        <span class="dot"></span>
+        <span class="line"></span>
+      </div>
+      <p>
+        You spent so many years planning the days that made us. This one, we'd
+        like to plan for you. Comfortable shoes, a picnic basket, a long drive
+        with the windows down — and a choice between two adventures, whichever
+        suits the mood.
+      </p>
+      <span class="sig">— with all our love</span>
+      <div class="ornament" aria-hidden="true">
+        <span class="line"></span>
+        <span class="dia"></span>
+        <span class="line"></span>
+      </div>
+    </section>
+
+    <!-- CHOOSE -->
+    <section class="choose">
+      <p class="label">Pick your day</p>
+      <h2>Two roads, both lovely.</h2>
+      <div class="toggle" role="tablist" aria-label="Choose an itinerary">
+        <button id="btn-a" role="tab" aria-selected="true" aria-controls="opt-a">
+          <span class="compass">N · 1H</span>
+          Sonoma
+        </button>
+        <button id="btn-b" role="tab" aria-selected="false" aria-controls="opt-b">
+          <span class="compass">S · 45M</span>
+          Peninsula
+        </button>
+      </div>
+    </section>
+
+    <!-- OPTION A -->
+    <article class="option active" id="opt-a" role="tabpanel" aria-labelledby="btn-a">
+      <header class="opt-head">
+        <p class="badge"><span class="pip"></span>Option A · Heading North<span class="pip"></span></p>
+        <h3>Sonoma <em>&amp;</em> Santa Rosa</h3>
+        <p class="theme">A morning hike through wine country, an afternoon with a beloved cartoonist, an early dinner before sundown.</p>
+        <div class="meta">
+          <span>≈ 1 hr drive</span>
+          <span class="sep">·</span>
+          <span>4 stops</span>
+          <span class="sep">·</span>
+          <span>Sat, May 9</span>
+        </div>
+      </header>
+
+      <div class="timeline">
+
+        <!-- MORNING HIKE -->
+        <div class="stop accent">
+          <p class="time">Morning · 9:00 a</p>
+          <h4>A walk among <em>redwoods</em></h4>
+          <p class="where">Sonoma Valley — pick one trail</p>
+          <p>Two trailheads, both within an hour of home. Choose by mood: a gentle history walk, or something more rugged with a creek and a view.</p>
+
+          <div class="picks">
+            <div class="pick">
+              <p class="pick-eye">Pick 01 · Easy &amp; storied</p>
+              <h5>Jack London <em>State Historic Park</em></h5>
+              <p class="sub">Glen Ellen</p>
+              <p>1,565 acres of trails, the Wolf House ruins, Beauty Ranch, and the House of Happy Walls Museum. Lake Trail loop passes the historic bathhouse, redwoods, and a stone dam Jack London built in 1913.</p>
+              <div class="stats">
+                <span><b>1.5 mi</b> loop</span>
+                <span><b>Easy</b> grade</span>
+                <span><b>~1 hr</b> drive</span>
+              </div>
+            </div>
+            <div class="pick">
+              <p class="pick-eye">Pick 02 · Wild &amp; wide-open</p>
+              <h5>Sugarloaf <em>Ridge State Park</em></h5>
+              <p class="sub">Kenwood</p>
+              <p>The "real hike" feel. Creek trails, canyon views, May wildflowers, and the Robert Ferguson Observatory tucked at the top. The Canyon &amp; Pony Gate loop is moderate and well-loved.</p>
+              <div class="stats">
+                <span><b>3.0 mi</b> loop</span>
+                <span><b>Moderate</b></span>
+                <span><b>~1h 20m</b> drive</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PICNIC -->
+        <div class="stop">
+          <p class="time">Midday · 12:30 p</p>
+          <h4>A picnic in the <em>shade</em></h4>
+          <p class="where">Trailhead picnic grounds</p>
+          <p>A blanket, a basket, something cold to drink. Both parks have flat, shaded tables tucked near the trailheads — pick whichever has the best light when we arrive.</p>
+        </div>
+
+        <!-- SCHULZ MUSEUM -->
+        <div class="stop accent">
+          <p class="time">Afternoon · 2:30 p</p>
+          <h4>The cartoonist's <em>museum</em></h4>
+          <p class="where">Charles M. Schulz Museum — Santa Rosa</p>
+          <p>Original comic strips, rotating exhibits, a recreation of the artist's studio, and an outdoor labyrinth to walk after. Sweet, unhurried, and a little bit nostalgic.</p>
+          <ul class="facts">
+            <li><b>Hours</b><span>Saturday, 10 a.m. – 5 p.m.</span></li>
+            <li><b>Tickets</b><span>$15 adult · $7 youth · purchased on arrival</span></li>
+            <li><b>Drive</b><span>~25 minutes from the trailheads</span></li>
+            <li><b>Stay</b><span>About 1.5 – 2 hours</span></li>
+          </ul>
+        </div>
+
+        <!-- DINNER -->
+        <div class="stop">
+          <p class="time">Early Evening · 5:30 p</p>
+          <h4>An early <em>dinner</em></h4>
+          <p class="where">Downtown Santa Rosa — your pick</p>
+
+          <div class="menu">
+            <div class="menu-group">
+              <p class="grp-label">Choose a table</p>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <span class="name">Stark's <em>Steak &amp; Seafood</em></span>
+                    <span class="addr">521 Adams St</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Stark%27s+Steak+%26+Seafood+521+Adams+St+Santa+Rosa+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">La Gare <em>French Restaurant</em></span>
+                    <span class="addr">208 Wilson St</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=La+Gare+French+Restaurant+208+Wilson+St+Santa+Rosa+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Bird <em>&amp; The Bottle</em></span>
+                    <span class="addr">1055 4th St</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Bird+%26+The+Bottle+1055+4th+St+Santa+Rosa+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">The <em>Spinster Sisters</em></span>
+                    <span class="addr">401 S A St</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=The+Spinster+Sisters+401+S+A+St+Santa+Rosa+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Ca'Bianca <em>Ristorante Italiano</em></span>
+                    <span class="addr">835 2nd St</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Ca%27Bianca+Ristorante+Italiano+835+2nd+St+Santa+Rosa+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Willi's <em>Wine Bar</em></span>
+                    <span class="addr">1415 Town and Country Dr</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Willi%27s+Wine+Bar+1415+Town+and+Country+Dr+Santa+Rosa+CA">Map ↗</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="drive">
+        <p class="eye">Drive home</p>
+        <p>About <em>1 hr 15 min</em>, traffic willing — Saturday evenings are kind.</p>
+      </div>
+    </article>
+
+    <!-- OPTION B -->
+    <article class="option" id="opt-b" role="tabpanel" aria-labelledby="btn-b" hidden>
+      <header class="opt-head">
+        <p class="badge"><span class="pip"></span>Option B · Heading South<span class="pip"></span></p>
+        <h3>Peninsula <em>&amp;</em> Coastside</h3>
+        <p class="theme">Hidden honeycombed sandstone, an ancient tree, redwood ferns underfoot — and dinner with a view of the water.</p>
+        <div class="meta">
+          <span>≈ 45 min drive</span>
+          <span class="sep">·</span>
+          <span>3 stops</span>
+          <span class="sep">·</span>
+          <span>Sat, May 9</span>
+        </div>
+      </header>
+
+      <div class="timeline">
+
+        <!-- HIKE -->
+        <div class="stop accent">
+          <p class="time">Late Morning · 10:30 a</p>
+          <h4>The <em>Tafoni</em> &amp; the old tree</h4>
+          <p class="where">El Corte de Madera Creek Open Space Preserve</p>
+          <p>Honeycomb sandstone formations that look almost otherworldly, plus the Methuselah Tree — an ancient, massive Douglas fir. Redwood groves and fern-lined trails the whole way.</p>
+          <ul class="facts">
+            <li><b>Trail</b><span>Tafoni · Fir · Methuselah Loop</span></li>
+            <li><b>Distance</b><span>~3.5 miles · moderate</span></li>
+            <li><b>Drive</b><span>~45 minutes from home</span></li>
+          </ul>
+        </div>
+
+        <!-- PICNIC -->
+        <div class="stop">
+          <p class="time">Midday · 1:00 p</p>
+          <h4>A picnic on the <em>sandstone</em></h4>
+          <p class="where">Near the Tafoni formations</p>
+          <p>Flat warm rock, dappled light through the firs. If the trail bench beckons, that's lunch. If not, there's Woodside or Half Moon Bay on the way back.</p>
+        </div>
+
+        <!-- AVIATION MUSEUM -->
+        <div class="stop">
+          <p class="time">Optional · 3:00 p</p>
+          <h4>An afternoon <em>detour</em></h4>
+          <p class="where">Hiller Aviation Museum — San Carlos</p>
+          <p>Real aircraft, flight simulators, aviation history. A good "if there's energy" stop on the way back, depending on dinner plans and how the legs feel.</p>
+          <ul class="facts">
+            <li><b>Hours</b><span>Daily, 10 a.m. – 5 p.m.</span></li>
+            <li><b>Tickets</b><span>$23 adult · $15 youth (4–17)</span></li>
+            <li><b>Stay</b><span>About 1 – 1.5 hours</span></li>
+          </ul>
+        </div>
+
+        <!-- DINNER -->
+        <div class="stop accent">
+          <p class="time">Evening · 6:00 p</p>
+          <h4>Dinner — <em>two directions</em></h4>
+          <p class="where">Peninsula or Coastside</p>
+
+          <div class="menu">
+
+            <div class="menu-group">
+              <p class="grp-label">Peninsula tables</p>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <span class="name">Timber <em>&amp; Salt</em></span>
+                    <span class="addr">881 Middlefield Rd, Redwood City</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Timber+%26+Salt+881+Middlefield+Rd+Redwood+City+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Bistro <em>Vida</em></span>
+                    <span class="addr">641 Santa Cruz Ave, Menlo Park</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Bistro+Vida+641+Santa+Cruz+Ave+Menlo+Park+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Ettan</span>
+                    <span class="addr">518 Bryant St, Palo Alto</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Ettan+518+Bryant+St+Palo+Alto+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Eylan</span>
+                    <span class="addr">500 El Camino Real, Menlo Park</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Eylan+500+El+Camino+Real+Menlo+Park+CA">Map ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-group">
+              <p class="grp-label">By the water</p>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <span class="name">Ciya</span>
+                    <span class="addr">408 Main St, Half Moon Bay</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Ciya+Mediterranean+408+Main+St+Half+Moon+Bay+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Sam's <em>Chowder House</em></span>
+                    <span class="addr">4210 CA-1, Half Moon Bay</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Sam%27s+Chowder+House+4210+CA-1+Half+Moon+Bay+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">La <em>Costanera</em></span>
+                    <span class="addr">260 Capistrano Rd, Half Moon Bay</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=La+Costanera+260+Capistrano+Rd+Half+Moon+Bay+CA">Map ↗</a>
+                </li>
+                <li>
+                  <div>
+                    <span class="name">Moonraker</span>
+                    <span class="addr">105 Rockaway Beach Ave, Pacifica</span>
+                  </div>
+                  <a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?q=Moonraker+Restaurant+105+Rockaway+Beach+Ave+Pacifica+CA">Map ↗</a>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="drive">
+        <p class="eye">Drive home</p>
+        <p>A short, easy <em>ride back</em> with the coast in the rear-view.</p>
+      </div>
+    </article>
+
+    <!-- RSVP -->
+    <section class="rsvp">
+      <div class="ornament" aria-hidden="true">
+        <span class="line"></span>
+        <span class="dot"></span>
+        <span class="dia"></span>
+        <span class="dot"></span>
+        <span class="line"></span>
+      </div>
+      <p class="eye">R · S · V · P</p>
+      <h3>Whichever you choose,<br/>we'll be there.</h3>
+      <p>Tell us a road and we'll handle the rest — packing the basket, charging the camera, queuing the playlist.</p>
+      <div class="seal" aria-hidden="true">
+        With<br/><b>Love</b>
+      </div>
+    </section>
+
+    <p class="footer">Made <span class="heart">♥</span> with care · May 9, 2026</p>
+
+  </main>
+
+<script>
+  (function(){
+    const btnA = document.getElementById('btn-a');
+    const btnB = document.getElementById('btn-b');
+    const optA = document.getElementById('opt-a');
+    const optB = document.getElementById('opt-b');
+
+    function show(which){
+      const a = which === 'a';
+      btnA.setAttribute('aria-selected', a ? 'true' : 'false');
+      btnB.setAttribute('aria-selected', a ? 'false' : 'true');
+      optA.classList.toggle('active', a);
+      optB.classList.toggle('active', !a);
+      optA.hidden = !a;
+      optB.hidden = a;
+      try { localStorage.setItem('mday-choice', which); } catch(e){}
+    }
+    btnA.addEventListener('click', () => show('a'));
+    btnB.addEventListener('click', () => show('b'));
+
+    try {
+      const saved = localStorage.getItem('mday-choice');
+      if (saved === 'b') show('b');
+    } catch(e){}
+  })();
+</script>
+</body>
+</html>
